@@ -4,7 +4,10 @@
   width:  50px;
     height:  50px; 
 max-width:  50px;
-  object-fit:  contain; 
+  object-fit:  cover; 
   display: inine-block;
 vertical-align:  middle;
+  border-radius:  50%;
+  overflow:  hidden;
+  border: 2px solid #1e211d;
 }
